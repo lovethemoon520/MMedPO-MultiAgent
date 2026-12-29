@@ -1,0 +1,402 @@
+[
+ {
+  "id": "mimic_67",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12986647/s53304821/242118cd-6bdba063-adaca217-6416aa90-0ee50864.jpg",
+  "question": "Can any anatomical findings be detected in the right lung?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_12759",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p15/p15491652/s52267806/380c9395-d6af3b18-b10d0584-c52b41b8-1ecdf1f1.jpg",
+  "question": "Is the patient's identified gender male?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_5235",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p17/p17938416/s57945085/370f4921-7a6644ba-5761cb31-6bee2248-c19e4971.jpg",
+  "question": "Are there any signs of devices in either the mediastinum or the left clavicle?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_4352",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12262788/s52574159/06f44d57-4d4b11f2-9337ae3a-6f37e2d7-636b63d8.jpg",
+  "question": "Can you identify any rib fracture on the X-ray?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_4466",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p13/p13724767/s56680789/609aa8ad-ddec36e4-ec630b6b-3513e975-9d7e9788.jpg",
+  "question": "Can you spot both linear/patchy atelectasis and costophrenic angle blunting?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_5451",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p11/p11006497/s55413422/54335756-2947f0c0-7bdc0d3b-c67125a0-24c7fec5.jpg",
+  "question": "Can you see any abnormality in the left chest wall?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_955",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p16/p16568389/s52106460/145831f0-dc6a9856-605825a0-966612fb-72f96f3f.jpg",
+  "question": "Can you identify any tubes/lines?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_2887",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p10/p10500002/s57969985/6733df97-22eb1108-293a5675-2d4752fe-84f6d3b5.jpg",
+  "question": "Do you notice any abnormalities?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_12345",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12815514/s55390640/037f84e5-65df8100-f42131e5-6aac2027-b9016db3.jpg",
+  "question": "Does this image have an AP orientation?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_2753",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p15/p15143186/s50900904/80ff2749-ef33c2f2-d427a6e0-fd7af72f-ab3908ab.jpg",
+  "question": "Have abnormalities been detected in both the upper mediastinum and right hemidiaphragm?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_3814",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p13/p13336663/s59460249/7b3813da-d6424541-fd7483ff-7e8e9693-1dbc7260.jpg",
+  "question": "Does the left lung display either subclavian line or vascular congestion?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_2756",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p18/p18882650/s50484186/7012e5d7-c55de59e-06d5ac5a-6caf6584-3177e778.jpg",
+  "question": "Have abnormalities been detected in both the neck and right costophrenic angle?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_1112",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p15/p15525007/s51377833/713008c9-d8c1c943-855aa72d-ec3cc539-cdbef6a7.jpg",
+  "question": "Can you detect any anatomical findings or devices?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_1395",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p11/p11999272/s56039952/6f585851-1ab953a5-57cfeb49-5692506c-5c8d216e.jpg",
+  "question": "Can you find both cardiac pacer and wires and aspiration?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_5649",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p11/p11218589/s59138139/7a1e4762-c176bd78-6281fe5c-6b0c9734-e9a4c8f1.jpg",
+  "question": "Is there an indication of abnormality in the mediastinum or neck?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_3204",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p11/p11111102/s59778034/57374d49-7a97d007-a2b356c4-b5905ee4-df5e9426.jpg",
+  "question": "Is any technical assessments present within the left lung?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_5441",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p19/p19921217/s54405682/471308d1-d1902ea2-f5f2effe-cd349213-bd9187ed.jpg",
+  "question": "Are there any abnormality present in the trachea?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_528",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p11/p11535733/s51270617/60949d6a-19fa6fb4-a9d83339-6a6b5799-d946f10a.jpg",
+  "question": "Can both calcified nodule and granulomatous diseases be identified within the right mid lung zone?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_5148",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p17/p17112656/s54649982/2ecfac0a-c478c3a7-e091af95-aab3b042-a91f4249.jpg",
+  "question": "Are there any signs of diseases in both the right lower lung zone and the left costophrenic angle?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_5517",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p18/p18794122/s56331259/03e550c0-88566549-d005722e-7092e0ec-ab044f98.jpg",
+  "question": "Can you see any abnormality in the carina?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_4568",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p16/p16300198/s58338685/655c3a0f-30907211-dbd83a4b-a1826c20-e7763a28.jpg",
+  "question": "Can you confirm the presence of either rotated or tracheostomy tube?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_5087",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p17/p17108130/s54345681/6af9ee52-1f6fe629-d81619c7-85ef19b8-fd3b4343.jpg",
+  "question": "Is there evidence of any diseases present in both the left lower lung zone and the cardiac silhouette?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_4997",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12049820/s54114967/28ab07d2-d79d797d-3d3055b3-a227a9cf-3e844b47.jpg",
+  "question": "Is there an indication of pneumothorax in either the right costophrenic angle or the right lung?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_3509",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p13/p13469377/s59385067/1a9036a7-f6645d14-6f93c905-041a858f-745ca82a.jpg",
+  "question": "Does the left chest wall exhibit any tubes/lines or anatomical findings?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_4123",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p13/p13469377/s59385067/1a9036a7-f6645d14-6f93c905-041a858f-745ca82a.jpg",
+  "question": "Can you detect any diseases or technical assessments?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_7679",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p16/p16628623/s55972160/3f1b172a-525b15c6-6bc1b652-f28ecbc2-49a21d7d.jpg",
+  "question": "Provide a list of all anatomical locations associated with spinal degenerative changes, but lacking spinal fracture.",
+  "answer": "spine",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_9094",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p16/p16690146/s54863731/80f82b6e-76277879-bc431851-193770ac-9f209cb8.jpg",
+  "question": "List all observed abnormalities.",
+  "answer": "lung opacity, pneumonia",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_8549",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p11/p11929103/s50078800/35fea1db-371d90fc-1c8a614a-3c105bf3-07ccef43.jpg",
+  "question": "What are all the tubes/lines you can identify?",
+  "answer": "endotracheal tube, enteric tube",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_8704",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p17/p17804052/s52718314/0a58f235-13ac293e-e2a206d3-ae402d32-6d5e05cd.jpg",
+  "question": "Please enumerate all technical assessments present solely in the right chest wall and absent in the right upper lung zone.",
+  "answer": "breast/nipple shadows",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_11488",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p17/p17924703/s52369902/74fe54ef-e21dc16b-8f7da07a-54119690-ca08626c.jpg",
+  "question": "Which position has an association with the pneumonia, the right lower lung zone or the left hilar structures?",
+  "answer": "right lower lung zone",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_8899",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p13/p13655979/s59650682/2dafe2ee-0866ae7a-358d8bb5-7fe40870-c05f49cc.jpg",
+  "question": "List all abnormalities observed in either left lung or left mid lung zone.",
+  "answer": "atelectasis",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_11329",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p16/p16015533/s59937280/12e31810-ee29a935-d370c78c-647f1a93-6711d17b.jpg",
+  "question": "In the context of anatomical findings, which corresponds more closely, lobar/segmental collapse or hernia?",
+  "answer": "hernia",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_6529",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p16/p16237702/s54919114/2ca7d8ff-be016c15-0e95353b-657e316e-ebd0504f.jpg",
+  "question": "List all the diseases and devices.",
+  "answer": "cardiac pacer and wires",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_8014",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p18/p18182458/s58849680/04fa0ff8-691bf780-561c1a54-9ac775c8-2148db45.jpg",
+  "question": "Specify all visible abnormalities.",
+  "answer": "atelectasis, linear/patchy atelectasis, lung opacity, mediastinal displacement, pneumonia, pulmonary edema/hazy opacity, superior mediastinal mass/enlargement, vascular congestion",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_11465",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p10/p10627407/s52618851/8160a75c-838c6407-fe86dbbc-c9e575a5-2f7f9a31.jpg",
+  "question": "Which position has an association with the vascular congestion, the left hilar structures or the right hilar structures?",
+  "answer": "left hilar structures, right hilar structures",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_9138",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12780512/s54848665/52fc4c71-a3fafeec-386c9ba1-c1433995-ac06b6fd.jpg",
+  "question": "What are all the observed abnormalities?",
+  "answer": "enteric tube",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_7526",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p18/p18061894/s55209280/50964a0d-2f5eac83-cf19ee16-55b0513d-22b8f58f.jpg",
+  "question": "List all the anatomical findings and diseases present.",
+  "answer": "copd/emphysema, hyperaeration, superior mediastinal mass/enlargement",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_6768",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12932354/s57839253/6760aa29-64431847-61f0f74c-d97fe18c-ce3456ab.jpg",
+  "question": "Please mention all detectable abnormalities in the right upper lung zone.",
+  "answer": "atelectasis, lung opacity",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_7619",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p18/p18747087/s50613053/21708a5c-7f7f65f4-9c7beba9-f13955e2-87c16408.jpg",
+  "question": "Please enumerate all anatomical findings present solely in the cardiac silhouette and absent in the left hemidiaphragm.",
+  "answer": "enlarged cardiac silhouette",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_11104",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p16/p16097925/s51134319/0c1807dd-f150225c-d0c4b36f-9f627ce4-73bb2146.jpg",
+  "question": "Which anatomical findings, vascular congestion or consolidation, is associated with the right lower lung zone?",
+  "answer": "consolidation",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_12552",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p18/p18338184/s50207092/61d6d0c5-0a4126d5-bcaf6b4e-7cd060b7-8f91bff8.jpg",
+  "question": "Which view is depicted in this x-ray, AP or PA?",
+  "answer": "ap",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_11145",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12844682/s58386843/6c7ecd09-2a66c768-26b1a80e-445bb37a-4fbcdd38.jpg",
+  "question": "Which diseases, pneumonia or aspiration, is associated with the left lower lung zone?",
+  "answer": "aspiration",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_7628",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p17/p17455506/s54632672/2b6194a8-124949d3-78be056f-77345cd8-7f852069.jpg",
+  "question": "Please enumerate all diseases present solely in the left lung and absent in the right lung.",
+  "answer": "pneumonia",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_7722",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12250782/s54959159/70300c7d-f58053cd-13fdedc9-b2a0ac98-7a6997f0.jpg",
+  "question": "Provide a list of all anatomical locations associated with costophrenic angle blunting, but lacking shoulder osteoarthritis.",
+  "answer": "left costophrenic angle, left lung",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_8116",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p12/p12215941/s53532266/2aee3eca-ddf6adea-80e26b80-ff12f81b-46dc2827.jpg",
+  "question": "Enumerate all the regions in the anatomy that are related to enteric tube.",
+  "answer": "abdomen, mediastinum, neck",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_8180",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p10/p10667992/s53900228/4813edd4-76d624cb-b4a2904c-96c9935f-25f89196.jpg",
+  "question": "Please list all common diseases found in both the trachea and upper mediastinum.",
+  "answer": "goiter",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_12669",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p18/p18448597/s55719219/57b5b3dd-29e5ee12-d13d33d4-53dcd5a1-ebd33a9a.jpg",
+  "question": "What is the projection view of this x-ray image?",
+  "answer": "pa",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_6756",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p17/p17460568/s58832894/02d57fbc-6e58a92c-80aa987d-1100a292-e1434183.jpg",
+  "question": "Please mention all detectable abnormalities in the upper mediastinum.",
+  "answer": "chest port, vascular calcification",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_8125",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p18/p18164517/s53870386/2cbf3571-7b48c6a3-5be1fcea-8ac7fb1b-73a145df.jpg",
+  "question": "Enumerate all the regions in the anatomy that are related to enlarged cardiac silhouette.",
+  "answer": "cardiac silhouette, mediastinum",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ },
+ {
+  "id": "mimic_7548",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/MIMIC_images/images/p13/p13279129/s58274868/83e8ec84-02a02fbf-e9990094-4d026afa-0b7d5125.jpg",
+  "question": "List all the tubes/lines and anatomical findings present.",
+  "answer": "lung opacity, pleural effusion, pulmonary edema/hazy opacity, vascular calcification",
+  "type": "open",
+  "dataset": "MIMIC-CXR"
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "id": "vrad_670",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic43433.jpg",
+  "question": "is there a bowel obstrution",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_166",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic40272.jpg",
+  "question": "Is the left lung field more white?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_113",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic21776.jpg",
+  "question": "is the cardiac silhouette small/stretched",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_830",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic21037.jpg",
+  "question": "Does this patient have an endotracheal tube placed?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1154",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic20375.jpg",
+  "question": "Is there ventricular enlargement?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_196",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic32933.jpg",
+  "question": "Is the left hemidiaphragm normal?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_847",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic16170.jpg",
+  "question": "Does this patient have pneumomediastinum?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_346",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic24220.jpg",
+  "question": "Are the bowel loops on the right or left side of the patient?",
+  "answer": "Left side",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1576",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic17693.jpg",
+  "question": "Is the image normal?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1120",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic33302.jpg",
+  "question": "Are there any pulmonary consolidations?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1875",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic38531.jpg",
+  "question": "Does the left hemidiaphragm appear flat?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1515",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic22037.jpg",
+  "question": "Is there a rib fracture?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_586",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic33226.jpg",
+  "question": "Is a pleural effusion present?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1536",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic24350.jpg",
+  "question": "Is there cardiac enlargement?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1478",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic31962.jpg",
+  "question": "Is there free air under the diaphragm?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_739",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic41325.jpg",
+  "question": "Is there involvement of the caudate nucleus?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1089",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic31394.jpg",
+  "question": "Is the location of the pulmonary nodules diffuse or lateralized to one side?",
+  "answer": "Diffuse",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_170",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic39088.jpg",
+  "question": "Is there oral contrast in the patient's small bowel?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_613",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic28378.jpg",
+  "question": "Is there a pleural effusion",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_949",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic40520.jpg",
+  "question": "Is the width of the cardiac silhouette normal?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_587",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic33226.jpg",
+  "question": "Is there a pleural effusion?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1923",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic60831.jpg",
+  "question": "Is the pathology seen hyperintense or hypointense in nature?",
+  "answer": "Hyperintense",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1574",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic29795.jpg",
+  "question": "Is there bone in the top of the image?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1097",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic46764.jpg",
+  "question": "Is there cortical atrophy?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_788",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic100132.jpg",
+  "question": "Was this image taken in the AP or PA plane?",
+  "answer": "PA",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1321",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic27646.jpg",
+  "question": "Is this an MRI?",
+  "answer": "no",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_138",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic22967.jpg",
+  "question": "Are there more than 5 enlarged (>1 cm) lymph nodes around the stomach",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_834",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic22684.jpg",
+  "question": "Can the liver be seen in this image?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_83",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic39086.jpg",
+  "question": "are there calcifications present on the abdominal aorta?",
+  "answer": "yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1281",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic18250.jpg",
+  "question": "Are the airway walls thickened in the bases?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1425",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic24967.jpg",
+  "question": "What plane are we in?",
+  "answer": "Axial",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1003",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic51426.jpg",
+  "question": "What type of MRI is this?",
+  "answer": "T2",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_330",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic47783.jpg",
+  "question": "How wide is the cardiac shadow?",
+  "answer": "Less than half the thorax",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_837",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic22684.jpg",
+  "question": "What vessel is seen just anterior to the spine enhancing with contrast?",
+  "answer": "The aorta",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1954",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic29048.jpg",
+  "question": "Where is the abnormality located in this image?",
+  "answer": "retrocardiac",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1155",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic33302.jpg",
+  "question": "What is the air under the left hemidiaphragm?",
+  "answer": "Stomach bubble",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_838",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic20208.jpg",
+  "question": "What two large vessels are seen directly anterior to the spinal column?",
+  "answer": "The aorta and the inferior vena cava",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_2147",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic22156.jpg",
+  "question": "How do you identify small bowel?",
+  "answer": "plicae circulares",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1824",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic41667.jpg",
+  "question": "What parts of the lung fields contain the most prominent ground glass opacities?",
+  "answer": "Lower lung fields",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1415",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic27142.jpg",
+  "question": "Which image modality is this?",
+  "answer": "MR - T2 weighted",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_2130",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic28180.jpg",
+  "question": "What symptoms would this patient present with?",
+  "answer": "RUQ pain, jaundice,weight loss?",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1667",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic22156.jpg",
+  "question": "What plane is the image in?",
+  "answer": "Axial",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_577",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic42307.jpg",
+  "question": "Would you suspect abcess or cancer for this finding?",
+  "answer": "Abscess",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_997",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic51426.jpg",
+  "question": "What structures are located near the hemorrhage shown?",
+  "answer": "Left thalamus and basal ganglia",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_547",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic42307.jpg",
+  "question": "What are the bright white structures, almost forming an X\"?\"",
+  "answer": "lateral ventricles",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_953",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic26248.jpg",
+  "question": "What are seen as hyperdense in the mediastinum of this image?",
+  "answer": "Sternal wires",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1943",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic47191.jpg",
+  "question": "What plane is this image in?",
+  "answer": "Axial",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_1905",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic33102.jpg",
+  "question": "How was this film taken?",
+  "answer": "PA",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_987",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic30273.jpg",
+  "question": "What is the bright round organ seen on the patient's left?",
+  "answer": "Left kidney",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ },
+ {
+  "id": "vrad_2020",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/VQA_RAD_images/synpic18461.jpg",
+  "question": "What is happening to the right heart border?",
+  "answer": "Partial silhouetting",
+  "type": "open",
+  "dataset": "VQA-RAD"
+ }
+]

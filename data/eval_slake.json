@@ -1,0 +1,482 @@
+[
+ {
+  "id": "slake_12805",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab548/source.jpg",
+  "question": "Does the larynx appear in the image?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12080",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab208/source.jpg",
+  "question": "Does the picture contain spleen?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_11963",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab105/source.jpg",
+  "question": "Is the lung healthy?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12915",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab605/source.jpg",
+  "question": "Does the picture contain bladder?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12294",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab311/source.jpg",
+  "question": "Is this image taken via X-Ray?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12242",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab269/source.jpg",
+  "question": "Does the picture contain heart?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12214",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab253/source.jpg",
+  "question": "Does the picture contain lung?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12110",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab224/source.jpg",
+  "question": "Does the picture contain kidney?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12910",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab605/source.jpg",
+  "question": "Is this a coronal section?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12072",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab185/source.jpg",
+  "question": "Is the lung healthy?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12844",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab561/source.jpg",
+  "question": "Are there organs in the picture that can adjust water and osmotic pressure balance?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12678",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab474/source.jpg",
+  "question": "Is this a T1 weighted or T2 weighted MRI image?",
+  "answer": "T2",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12054",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab173/source.jpg",
+  "question": "Which organ is abnormal, heart or lung?",
+  "answer": "Lung",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12738",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab513/source.jpg",
+  "question": "Is this an MRI image with T2 weighted?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12535",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab401/source.jpg",
+  "question": "Is this sagittal plane?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_11976",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab13/source.jpg",
+  "question": "Does the liver look normal?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_11975",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab13/source.jpg",
+  "question": "Is there any abnormality in the spleen?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12062",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab18/source.jpg",
+  "question": "Does the picture contain spleen?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12211",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab253/source.jpg",
+  "question": "Does the picture contain liver?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12227",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab264/source.jpg",
+  "question": "Does the picture contain lung?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12632",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab447/source.jpg",
+  "question": "Which kind of weighting is this image generated with, t1 or t2?",
+  "answer": "T2",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12758",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab529/source.jpg",
+  "question": "Is this a coronal section?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_11970",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab124/source.jpg",
+  "question": "Are there abnormalities in this image?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12700",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab49/source.jpg",
+  "question": "Does the brain look abnormal?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12178",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab250/source.jpg",
+  "question": "Does the picture contain heart?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12887",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab580/source.jpg",
+  "question": "Does the picture contain the organ that could promote blood flow?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12815",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab554/source.jpg",
+  "question": "Does the picture contain colon?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12875",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab58/source.jpg",
+  "question": "Is the brain healthy?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12528",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab386/source.jpg",
+  "question": "Can effusion be observed on the lower left lung in this picture?",
+  "answer": "Yes",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12212",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab253/source.jpg",
+  "question": "Does the picture contain kidney?",
+  "answer": "No",
+  "type": "closed",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12668",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab473/source.jpg",
+  "question": "What imaging modality was used?",
+  "answer": "MRI",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12917",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab605/source.jpg",
+  "question": "What is the effect of the gray organ on the center of this picture?",
+  "answer": "Store urine",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12386",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab344/source.jpg",
+  "question": "Which part of the human body is the organ located in the image?",
+  "answer": "Chest",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_11945",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab103/source.jpg",
+  "question": "What modality is used to take this image?",
+  "answer": "CT",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12207",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab253/source.jpg",
+  "question": "What modality is used to take this image?",
+  "answer": "CT",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12621",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab436/source.jpg",
+  "question": "What is the main cause of the disease on the right lobe of brain in this picture?",
+  "answer": "Brain embryonic tissue dysplasia, genetic factors, chemical factors",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12480",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab375/source.jpg",
+  "question": "What is the organ system visualized?",
+  "answer": "Chest",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12203",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab252/source.jpg",
+  "question": "What organ is the gray part on the left of the image?",
+  "answer": "Liver",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12296",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab311/source.jpg",
+  "question": "Which part of the body does this image belong to?",
+  "answer": "Chest",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12474",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab375/source.jpg",
+  "question": "How was this image taken?",
+  "answer": "X-Ray",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12108",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab224/source.jpg",
+  "question": "What is the largest organ in the picture?",
+  "answer": "Liver",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12090",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab219/source.jpg",
+  "question": "What modality is used to take this image?",
+  "answer": "CT",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12544",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab401/source.jpg",
+  "question": "How many ears are shown in this image?",
+  "answer": "0",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12103",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab219/source.jpg",
+  "question": "What is the rightmost organ in this image?",
+  "answer": "Left Lung",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12507",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab385/source.jpg",
+  "question": "Which part of chest is abnormal in this image?",
+  "answer": "Lower Left Lung",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12486",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab375/source.jpg",
+  "question": "What is the effect of the center organ in this picture?",
+  "answer": "Promote blood flow",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12946",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab71/source.jpg",
+  "question": "Which part of the body does this image belong to?",
+  "answer": "Brain",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12367",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab329/source.jpg",
+  "question": "How to prevent the occurrence of the disease on the lower left lobe of lung in this image?",
+  "answer": "Live healthy, enhance physical fitness",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12005",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab147/source.jpg",
+  "question": "What diseases are included in the picture?",
+  "answer": "Atelectasis, Mass",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12688",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab483/source.jpg",
+  "question": "Where does the image represent in the body?",
+  "answer": "Head",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12818",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab554/source.jpg",
+  "question": "How many existing heart in this image?",
+  "answer": "0",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12151",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab235/source.jpg",
+  "question": "What is the organ on the lower right corner of this image?",
+  "answer": "Spleen",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12542",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab401/source.jpg",
+  "question": "What color is the right temporal lobe in the picture?",
+  "answer": "Gray",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12059",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab18/source.jpg",
+  "question": "What is the largest organ in the picture?",
+  "answer": "Liver",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12848",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab573/source.jpg",
+  "question": "Which organ system is imaged?",
+  "answer": "Abdomen",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12411",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab350/source.jpg",
+  "question": "How much damage will be caused to the body taking such an image?",
+  "answer": "A Little",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12990",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab93/source.jpg",
+  "question": "Which part of the body does this image belong to?",
+  "answer": "Chest",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12968",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab82/source.jpg",
+  "question": "What diseases are included in the picture?",
+  "answer": "None",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12514",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab385/source.jpg",
+  "question": "What color does the left lung show in the picture?",
+  "answer": "Black",
+  "type": "open",
+  "dataset": "SLAKE"
+ },
+ {
+  "id": "slake_12895",
+  "image": "/Users/linxujie/Documents/\u591a\u6a21\u6001\u6570\u636e\u6316\u6398/\u5927\u4f5c\u4e1a-MultiAgent\u533b\u5b66VLM\u504f\u597d\u4f18\u5316/raw_data/SLAKE/Slake1.0/imgs/xmlab586/source.jpg",
+  "question": "What is the function of the organ on the top of this image?",
+  "answer": "Promote blood flow",
+  "type": "open",
+  "dataset": "SLAKE"
+ }
+]

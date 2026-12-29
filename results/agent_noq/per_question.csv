@@ -1,0 +1,164 @@
+method,dataset,id,type,question,answer,prediction,score
+agent_noq,SLAKE,slake_12805,closed,Does the larynx appear in the image?,No,Yes,0.0
+agent_noq,SLAKE,slake_12080,closed,Does the picture contain spleen?,No,Yes,0.0
+agent_noq,SLAKE,slake_11963,closed,Is the lung healthy?,No,No,1.0
+agent_noq,SLAKE,slake_12915,closed,Does the picture contain bladder?,Yes,yes,1.0
+agent_noq,SLAKE,slake_12294,closed,Is this image taken via X-Ray?,Yes,no,0.0
+agent_noq,SLAKE,slake_12242,closed,Does the picture contain heart?,No,Yes,0.0
+agent_noq,SLAKE,slake_12214,closed,Does the picture contain lung?,Yes,Yes,1.0
+agent_noq,SLAKE,slake_12110,closed,Does the picture contain kidney?,No,yes,0.0
+agent_noq,SLAKE,slake_12910,closed,Is this a coronal section?,No,No,1.0
+agent_noq,SLAKE,slake_12072,closed,Is the lung healthy?,No,No,1.0
+agent_noq,SLAKE,slake_12844,closed,Are there organs in the picture that can adjust water and osmotic pressure balance?,Yes,No,0.0
+agent_noq,SLAKE,slake_12678,closed,Is this a T1 weighted or T2 weighted MRI image?,T2,T1 weighted MRI image,0.0
+agent_noq,SLAKE,slake_12054,closed,"Which organ is abnormal, heart or lung?",Lung,Heart,0.0
+agent_noq,SLAKE,slake_12738,closed,Is this an MRI image with T2 weighted?,No,Yes,0.0
+agent_noq,SLAKE,slake_12535,closed,Is this sagittal plane?,No,Yes,0.0
+agent_noq,SLAKE,slake_11976,closed,Does the liver look normal?,Yes,No,0.0
+agent_noq,SLAKE,slake_11975,closed,Is there any abnormality in the spleen?,No,No,1.0
+agent_noq,SLAKE,slake_12062,closed,Does the picture contain spleen?,Yes,no,0.0
+agent_noq,SLAKE,slake_12211,closed,Does the picture contain liver?,Yes,Yes,1.0
+agent_noq,SLAKE,slake_12227,closed,Does the picture contain lung?,No,Yes,0.0
+agent_noq,SLAKE,slake_12632,closed,"Which kind of weighting is this image generated with, t1 or t2?",T2,t1,0.0
+agent_noq,SLAKE,slake_12758,closed,Is this a coronal section?,No,Yes,0.0
+agent_noq,SLAKE,slake_11970,closed,Are there abnormalities in this image?,Yes,A chest X-ray shows the lungs and heart in the right lung.,0.0
+agent_noq,SLAKE,slake_12700,closed,Does the brain look abnormal?,Yes,Yes,1.0
+agent_noq,SLAKE,slake_12178,closed,Does the picture contain heart?,Yes,yes,1.0
+agent_noq,SLAKE,slake_12887,closed,Does the picture contain the organ that could promote blood flow?,Yes,heart,0.0
+agent_noq,SLAKE,slake_12815,closed,Does the picture contain colon?,No,Yes,0.0
+agent_noq,SLAKE,slake_12875,closed,Is the brain healthy?,No,The answer is yes,0.0
+agent_noq,SLAKE,slake_12528,closed,Can effusion be observed on the lower left lung in this picture?,Yes,yes,1.0
+agent_noq,SLAKE,slake_12212,closed,Does the picture contain kidney?,No,Yes,0.0
+agent_noq,SLAKE,slake_12668,open,What imaging modality was used?,MRI,MRI,1.0
+agent_noq,SLAKE,slake_12917,open,What is the effect of the gray organ on the center of this picture?,Store urine,image,0.0
+agent_noq,SLAKE,slake_12386,open,Which part of the human body is the organ located in the image?,Chest,The lungs,0.0
+agent_noq,SLAKE,slake_11945,open,What modality is used to take this image?,CT,A medical scan of a heart,0.0
+agent_noq,SLAKE,slake_12207,open,What modality is used to take this image?,CT,CT scan,0.6666666666666666
+agent_noq,SLAKE,slake_12621,open,What is the main cause of the disease on the right lobe of brain in this picture?,"Brain embryonic tissue dysplasia, genetic factors, chemical factors",Alzheimer's disease,0.0
+agent_noq,SLAKE,slake_12480,open,What is the organ system visualized?,Chest,The liver,0.0
+agent_noq,SLAKE,slake_12203,open,What organ is the gray part on the left of the image?,Liver,liver,1.0
+agent_noq,SLAKE,slake_12296,open,Which part of the body does this image belong to?,Chest,chest,1.0
+agent_noq,SLAKE,slake_12474,open,How was this image taken?,X-Ray,x-ray,1.0
+agent_noq,SLAKE,slake_12108,open,What is the largest organ in the picture?,Liver,liver,1.0
+agent_noq,SLAKE,slake_12090,open,What modality is used to take this image?,CT,CT scan,0.6666666666666666
+agent_noq,SLAKE,slake_12544,open,How many ears are shown in this image?,0,2,0.0
+agent_noq,SLAKE,slake_12103,open,What is the rightmost organ in this image?,Left Lung,Right side of the image,0.0
+agent_noq,SLAKE,slake_12507,open,Which part of chest is abnormal in this image?,Lower Left Lung,Right lung,0.4
+agent_noq,SLAKE,slake_12486,open,What is the effect of the center organ in this picture?,Promote blood flow,heart,0.0
+agent_noq,SLAKE,slake_12946,open,Which part of the body does this image belong to?,Brain,brain,1.0
+agent_noq,SLAKE,slake_12367,open,How to prevent the occurrence of the disease on the lower left lobe of lung in this image?,"Live healthy, enhance physical fitness",Remove the tumor,0.0
+agent_noq,SLAKE,slake_12005,open,What diseases are included in the picture?,"Atelectasis, Mass","The image is a medical scan of a human chest X-ray. The X-ray is taken from the chest,",0.0
+agent_noq,SLAKE,slake_12688,open,Where does the image represent in the body?,Head,The brain,0.0
+agent_noq,SLAKE,slake_12818,open,How many existing heart in this image?,0,1,0.0
+agent_noq,SLAKE,slake_12151,open,What is the organ on the lower right corner of this image?,Spleen,liver,0.0
+agent_noq,SLAKE,slake_12542,open,What color is the right temporal lobe in the picture?,Gray,white,0.0
+agent_noq,SLAKE,slake_12059,open,What is the largest organ in the picture?,Liver,liver,1.0
+agent_noq,SLAKE,slake_12848,open,Which organ system is imaged?,Abdomen,Gastrointestinal system,0.0
+agent_noq,SLAKE,slake_12411,open,How much damage will be caused to the body taking such an image?,A Little,"The image does not provide any specific damage to the body, but it does show the chest area with the ribs and the",0.0
+agent_noq,SLAKE,slake_12990,open,Which part of the body does this image belong to?,Chest,brain,0.0
+agent_noq,SLAKE,slake_12968,open,What diseases are included in the picture?,None,"The image is a medical scan of a human chest. The scan is taken from a CT scan, which is a type",0.0
+agent_noq,SLAKE,slake_12514,open,What color does the left lung show in the picture?,Black,Gray,0.0
+agent_noq,SLAKE,slake_12895,open,What is the function of the organ on the top of this image?,Promote blood flow,liver,0.0
+agent_noq,VQA-RAD,vrad_670,closed,is there a bowel obstrution,yes,A large mass is visible in the abdominal cavity.,0.0
+agent_noq,VQA-RAD,vrad_166,closed,Is the left lung field more white?,yes,No,0.0
+agent_noq,VQA-RAD,vrad_113,closed,is the cardiac silhouette small/stretched,Yes,No,0.0
+agent_noq,VQA-RAD,vrad_830,closed,Does this patient have an endotracheal tube placed?,No,No,1.0
+agent_noq,VQA-RAD,vrad_1154,closed,Is there ventricular enlargement?,No,Yes,0.0
+agent_noq,VQA-RAD,vrad_196,closed,Is the left hemidiaphragm normal?,Yes,No,0.0
+agent_noq,VQA-RAD,vrad_847,closed,Does this patient have pneumomediastinum?,No,Yes,0.0
+agent_noq,VQA-RAD,vrad_346,closed,Are the bowel loops on the right or left side of the patient?,Left side,Left side,1.0
+agent_noq,VQA-RAD,vrad_1576,closed,Is the image normal?,No,No,1.0
+agent_noq,VQA-RAD,vrad_1120,closed,Are there any pulmonary consolidations?,No,No,1.0
+agent_noq,VQA-RAD,vrad_1875,closed,Does the left hemidiaphragm appear flat?,Yes,No,0.0
+agent_noq,VQA-RAD,vrad_1515,closed,Is there a rib fracture?,No,No,1.0
+agent_noq,VQA-RAD,vrad_586,closed,Is a pleural effusion present?,No,No,1.0
+agent_noq,VQA-RAD,vrad_1536,closed,Is there cardiac enlargement?,Yes,Yes,1.0
+agent_noq,VQA-RAD,vrad_1478,closed,Is there free air under the diaphragm?,No,No,1.0
+agent_noq,VQA-RAD,vrad_739,closed,Is there involvement of the caudate nucleus?,yes,Yes,1.0
+agent_noq,VQA-RAD,vrad_1089,closed,Is the location of the pulmonary nodules diffuse or lateralized to one side?,Diffuse,Diffuse,1.0
+agent_noq,VQA-RAD,vrad_170,closed,Is there oral contrast in the patient's small bowel?,Yes,Yes,1.0
+agent_noq,VQA-RAD,vrad_613,closed,Is there a pleural effusion,No,No,1.0
+agent_noq,VQA-RAD,vrad_949,closed,Is the width of the cardiac silhouette normal?,No,Yes,0.0
+agent_noq,VQA-RAD,vrad_587,closed,Is there a pleural effusion?,No,No,1.0
+agent_noq,VQA-RAD,vrad_1923,closed,Is the pathology seen hyperintense or hypointense in nature?,Hyperintense,Hyperintense,1.0
+agent_noq,VQA-RAD,vrad_1574,closed,Is there bone in the top of the image?,No,No,1.0
+agent_noq,VQA-RAD,vrad_1097,closed,Is there cortical atrophy?,No,No,1.0
+agent_noq,VQA-RAD,vrad_788,closed,Was this image taken in the AP or PA plane?,PA,WL,0.0
+agent_noq,VQA-RAD,vrad_1321,closed,Is this an MRI?,no,No,1.0
+agent_noq,VQA-RAD,vrad_138,closed,Are there more than 5 enlarged (>1 cm) lymph nodes around the stomach,Yes,Yes,1.0
+agent_noq,VQA-RAD,vrad_834,closed,Can the liver be seen in this image?,Yes,Yes,1.0
+agent_noq,VQA-RAD,vrad_83,closed,are there calcifications present on the abdominal aorta?,yes,Yes,1.0
+agent_noq,VQA-RAD,vrad_1281,closed,Are the airway walls thickened in the bases?,Yes,Yes,1.0
+agent_noq,VQA-RAD,vrad_1425,open,What plane are we in?,Axial,Axial.,1.0
+agent_noq,VQA-RAD,vrad_1003,open,What type of MRI is this?,T2,"The image is a transverse (axial) MRI scan of the brain. The scan shows the brain's structure, including the",0.0
+agent_noq,VQA-RAD,vrad_330,open,How wide is the cardiac shadow?,Less than half the thorax,The cardiac shadow is approximately 1.5 cm wide.,0.0
+agent_noq,VQA-RAD,vrad_837,open,What vessel is seen just anterior to the spine enhancing with contrast?,The aorta,Right vertebral artery,0.0
+agent_noq,VQA-RAD,vrad_1954,open,Where is the abnormality located in this image?,retrocardiac,Right lung area,0.0
+agent_noq,VQA-RAD,vrad_1155,open,What is the air under the left hemidiaphragm?,Stomach bubble,CO2,0.0
+agent_noq,VQA-RAD,vrad_838,open,What two large vessels are seen directly anterior to the spinal column?,The aorta and the inferior vena cava,Right vertebral artery and right subclavian vein.,0.1818181818181818
+agent_noq,VQA-RAD,vrad_2147,open,How do you identify small bowel?,plicae circulares,Abscesses,0.0
+agent_noq,VQA-RAD,vrad_1824,open,What parts of the lung fields contain the most prominent ground glass opacities?,Lower lung fields,The right lung fields contain the most prominent ground glass opacities.,0.3333333333333333
+agent_noq,VQA-RAD,vrad_1415,open,Which image modality is this?,MR - T2 weighted,MRI,0.0
+agent_noq,VQA-RAD,vrad_2130,open,What symptoms would this patient present with?,"RUQ pain, jaundice,weight loss?","The patient would present with a large mass, likely a tumor, in the right kidney, which could be a tumor of",0.0
+agent_noq,VQA-RAD,vrad_1667,open,What plane is the image in?,Axial,Axial,1.0
+agent_noq,VQA-RAD,vrad_577,open,Would you suspect abcess or cancer for this finding?,Abscess,Abcess,0.0
+agent_noq,VQA-RAD,vrad_997,open,What structures are located near the hemorrhage shown?,Left thalamus and basal ganglia,"The structures located near the hemorrhage include the cerebral cortex, basal ganglia, and ventricles.",0.37499999999999994
+agent_noq,VQA-RAD,vrad_547,open,"What are the bright white structures, almost forming an X""?""",lateral ventricles,MRI scan,0.0
+agent_noq,VQA-RAD,vrad_953,open,What are seen as hyperdense in the mediastinum of this image?,Sternal wires,Cricopharynx,0.0
+agent_noq,VQA-RAD,vrad_1943,open,What plane is this image in?,Axial,Axial,1.0
+agent_noq,VQA-RAD,vrad_1905,open,How was this film taken?,PA,Aerial view of the chest,0.0
+agent_noq,VQA-RAD,vrad_987,open,What is the bright round organ seen on the patient's left?,Left kidney,Kidney,0.6666666666666666
+agent_noq,VQA-RAD,vrad_2020,open,What is happening to the right heart border?,Partial silhouetting,The right heart border is slightly darker than the left heart border.,0.0
+agent_noq,MIMIC-CXR,mimic_67,closed,Can any anatomical findings be detected in the right lung?,yes,"Yes, the right lung can be detected by the presence of a small amount of air visible in the right lung space,",1.0
+agent_noq,MIMIC-CXR,mimic_12759,closed,Is the patient's identified gender male?,yes,Yes,1.0
+agent_noq,MIMIC-CXR,mimic_5235,closed,Are there any signs of devices in either the mediastinum or the left clavicle?,no,"Yes, there are signs of devices in either the mediastinum or the left clavicle. The presence of",0.0
+agent_noq,MIMIC-CXR,mimic_4352,closed,Can you identify any rib fracture on the X-ray?,no,"No, there is no visible rib fracture on the X-ray. The X-ray shows the bones in the thoracic",1.0
+agent_noq,MIMIC-CXR,mimic_4466,closed,Can you spot both linear/patchy atelectasis and costophrenic angle blunting?,no,Yes,0.0
+agent_noq,MIMIC-CXR,mimic_5451,closed,Can you see any abnormality in the left chest wall?,no,No,1.0
+agent_noq,MIMIC-CXR,mimic_955,closed,Can you identify any tubes/lines?,yes,The image shows a chest X-ray taken from the left side of the chest. The X-ray shows the lungs,0.0
+agent_noq,MIMIC-CXR,mimic_2887,closed,Do you notice any abnormalities?,yes,Yes,1.0
+agent_noq,MIMIC-CXR,mimic_12345,closed,Does this image have an AP orientation?,no,no,1.0
+agent_noq,MIMIC-CXR,mimic_2753,closed,Have abnormalities been detected in both the upper mediastinum and right hemidiaphragm?,yes,"Yes, the image shows a clear and detailed view of the heart, which is a crucial part of the cardiovascular system.",1.0
+agent_noq,MIMIC-CXR,mimic_3814,closed,Does the left lung display either subclavian line or vascular congestion?,no,No,1.0
+agent_noq,MIMIC-CXR,mimic_2756,closed,Have abnormalities been detected in both the neck and right costophrenic angle?,yes,"Yes, the image shows a clear and detailed view of the thoracic cavity, which includes the neck and right costophren",1.0
+agent_noq,MIMIC-CXR,mimic_1112,closed,Can you detect any anatomical findings or devices?,yes,"Yes, the image shows a clear view of the heart, which is a vital organ in the human body. The heart",1.0
+agent_noq,MIMIC-CXR,mimic_1395,closed,Can you find both cardiac pacer and wires and aspiration?,yes,"The answer is no, the image does not contain any cardiac pacer or wires. The image shows a chest X-",0.0
+agent_noq,MIMIC-CXR,mimic_5649,closed,Is there an indication of abnormality in the mediastinum or neck?,no,"Yes, there is an indication of abnormality in the mediastinum or neck. The presence of a large, irregular",0.0
+agent_noq,MIMIC-CXR,mimic_3204,closed,Is any technical assessments present within the left lung?,no,No,1.0
+agent_noq,MIMIC-CXR,mimic_5441,closed,Are there any abnormality present in the trachea?,no,"Yes, there is a noticeable deviation from the normal shape of the trachea, which is a tube that connects the mouth",0.0
+agent_noq,MIMIC-CXR,mimic_528,closed,Can both calcified nodule and granulomatous diseases be identified within the right mid lung zone?,yes,"Yes, both calcified nodule and granulomatous diseases can be identified within the right mid lung zone. The right",1.0
+agent_noq,MIMIC-CXR,mimic_5148,closed,Are there any signs of diseases in both the right lower lung zone and the left costophrenic angle?,no,"To answer this question, we need to analyze the image and identify any signs of diseases in both the right lower lung zone",0.0
+agent_noq,MIMIC-CXR,mimic_5517,closed,Can you see any abnormality in the carina?,no,No,1.0
+agent_noq,MIMIC-CXR,mimic_4568,closed,Can you confirm the presence of either rotated or tracheostomy tube?,no,The image does not provide any information about the presence of either rotated or tracheostomy tube.,0.0
+agent_noq,MIMIC-CXR,mimic_5087,closed,Is there evidence of any diseases present in both the left lower lung zone and the cardiac silhouette?,no,"Yes, there is evidence of a possible pulmonary embolism (PE) in the left lower lung zone, which is",0.0
+agent_noq,MIMIC-CXR,mimic_4997,closed,Is there an indication of pneumothorax in either the right costophrenic angle or the right lung?,no,The image does not provide any clear indication of a pneumothorax in either the right costophrenic angle or,0.0
+agent_noq,MIMIC-CXR,mimic_3509,closed,Does the left chest wall exhibit any tubes/lines or anatomical findings?,no,No,1.0
+agent_noq,MIMIC-CXR,mimic_4123,closed,Can you detect any diseases or technical assessments?,no,Yes,0.0
+agent_noq,MIMIC-CXR,mimic_7679,open,"Provide a list of all anatomical locations associated with spinal degenerative changes, but lacking spinal fracture.",spine,"The image shows a cross-sectional view of the spine, showing the vertebrae and the spinal cord. The vertebrae are visible",0.14285714285714288
+agent_noq,MIMIC-CXR,mimic_9094,open,List all observed abnormalities.,"lung opacity, pneumonia","Right heart valve, left ventricular hypertrophy, left ventricular hypertrophy, left ventricular hypertrophy, left ventricular hypertrophy,",0.0
+agent_noq,MIMIC-CXR,mimic_8549,open,What are all the tubes/lines you can identify?,"endotracheal tube, enteric tube","The image shows a chest X-ray, specifically a chest X-ray of a person. The X-ray shows",0.0
+agent_noq,MIMIC-CXR,mimic_8704,open,Please enumerate all technical assessments present solely in the right chest wall and absent in the right upper lung zone.,breast/nipple shadows,The right lung is the right lung is the right lung is the right lung is the right lung is the right lung is,0.0
+agent_noq,MIMIC-CXR,mimic_11488,open,"Which position has an association with the pneumonia, the right lower lung zone or the left hilar structures?",right lower lung zone,The right lower lung zone.,1.0
+agent_noq,MIMIC-CXR,mimic_8899,open,List all abnormalities observed in either left lung or left mid lung zone.,atelectasis,The left lung is enlarged and has a darker appearance compared to the right lung.,0.0
+agent_noq,MIMIC-CXR,mimic_11329,open,"In the context of anatomical findings, which corresponds more closely, lobar/segmental collapse or hernia?",hernia,"The image of the ribs and the image of the abdomen correspond more closely to the image of the ribs, which are more",0.0
+agent_noq,MIMIC-CXR,mimic_6529,open,List all the diseases and devices.,cardiac pacer and wires,The image shows a chest X-ray of a person with a tumor in the right lung. The tumor is located in,0.0
+agent_noq,MIMIC-CXR,mimic_8014,open,Specify all visible abnormalities.,"atelectasis, linear/patchy atelectasis, lung opacity, mediastinal displacement, pneumonia, pulmonary edema/hazy opacity, superior mediastinal mass/enlargement, vascular congestion",The lungs are slightly enlarged and have a bluish tint. There are some areas of the lungs that appear darker due to the,0.0
+agent_noq,MIMIC-CXR,mimic_11465,open,"Which position has an association with the vascular congestion, the left hilar structures or the right hilar structures?","left hilar structures, right hilar structures",The left hilar structures.,0.8571428571428571
+agent_noq,MIMIC-CXR,mimic_9138,open,What are all the observed abnormalities?,enteric tube,"The patient has a heart rate of 100, a blood pressure of 120/80 mm",0.0
+agent_noq,MIMIC-CXR,mimic_7526,open,List all the anatomical findings and diseases present.,"copd/emphysema, hyperaeration, superior mediastinal mass/enlargement",The image shows a chest X-ray taken from a patient who has undergone a surgical procedure. The X-ray shows,0.0
+agent_noq,MIMIC-CXR,mimic_6768,open,Please mention all detectable abnormalities in the right upper lung zone.,"atelectasis, lung opacity",The right lung is not visible in this image.,0.18181818181818182
+agent_noq,MIMIC-CXR,mimic_7619,open,Please enumerate all anatomical findings present solely in the cardiac silhouette and absent in the left hemidiaphragm.,enlarged cardiac silhouette,"The heart is visible in the thoracic cavity, with the left hemidiaphragm visible in the lower right quadrant. The",0.0
+agent_noq,MIMIC-CXR,mimic_11104,open,"Which anatomical findings, vascular congestion or consolidation, is associated with the right lower lung zone?",consolidation,"Right lower lung zone, which is the lower part of the lung, is associated with vascular congestion or consolidation.",0.13333333333333333
+agent_noq,MIMIC-CXR,mimic_12552,open,"Which view is depicted in this x-ray, AP or PA?",ap,AP,1.0
+agent_noq,MIMIC-CXR,mimic_11145,open,"Which diseases, pneumonia or aspiration, is associated with the left lower lung zone?",aspiration,The left lower lung zone is associated with pneumonia.,0.0
+agent_noq,MIMIC-CXR,mimic_7628,open,Please enumerate all diseases present solely in the left lung and absent in the right lung.,pneumonia,"The diseases present in the left lung and absent in the right lung are:
+
+- Pulmonary edema
+- Pulmonary fibrosis",0.0
+agent_noq,MIMIC-CXR,mimic_7722,open,"Provide a list of all anatomical locations associated with costophrenic angle blunting, but lacking shoulder osteoarthritis.","left costophrenic angle, left lung",The costophrenic angle is the angle between the costophrenal fissure and the costophrenal fiss,0.3333333333333333
+agent_noq,MIMIC-CXR,mimic_8116,open,Enumerate all the regions in the anatomy that are related to enteric tube.,"abdomen, mediastinum, neck",The enteric tube is a tube that runs from the mouth to the anus.,0.0
+agent_noq,MIMIC-CXR,mimic_8180,open,Please list all common diseases found in both the trachea and upper mediastinum.,goiter,The trachea is the tube that carries air from the mouth and nose to the lungs. It is surrounded by the trache,0.0
+agent_noq,MIMIC-CXR,mimic_12669,open,What is the projection view of this x-ray image?,pa,"The x-ray image is a frontal view of the chest, showing the lungs and heart.",0.0
+agent_noq,MIMIC-CXR,mimic_6756,open,Please mention all detectable abnormalities in the upper mediastinum.,"chest port, vascular calcification","The visible abnormalities in the upper mediastinum include a large mass in the right lung base, a small mass in",0.0
+agent_noq,MIMIC-CXR,mimic_8125,open,Enumerate all the regions in the anatomy that are related to enlarged cardiac silhouette.,"cardiac silhouette, mediastinum",The lungs,0.0
+agent_noq,MIMIC-CXR,mimic_7548,open,List all the tubes/lines and anatomical findings present.,"lung opacity, pleural effusion, pulmonary edema/hazy opacity, vascular calcification","The image shows a chest X-ray taken from a posterior view, showing the lungs and heart. The lungs are visible",0.0
